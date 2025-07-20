@@ -1,0 +1,250 @@
+2025-07-18 08:44:16,285 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 08:44:18,846 [INFO] admin opened Sales Screen.
+2025-07-18 08:44:18,895 [INFO] SalesScreen opened.
+2025-07-18 08:46:55,448 [INFO] User clicked Back on SalesScreen.
+2025-07-18 08:46:56,476 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-18 08:46:56,540 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 08:47:10,859 [INFO] admin opened Sales Screen.
+2025-07-18 08:47:10,913 [INFO] SalesScreen opened.
+2025-07-18 08:47:17,331 [INFO] Added to cart: Milk - 1L
+2025-07-18 08:47:21,590 [INFO] Added to cart: Milk - 1L
+2025-07-18 08:47:22,215 [INFO] Added to cart: Milk - 1L
+2025-07-18 08:47:22,618 [INFO] Added to cart: Milk - 1L
+2025-07-18 08:47:36,832 [INFO] Checkout complete. Paid 13.97 by Transfer.
+2025-07-18 08:47:48,139 [INFO] User clicked Logout on SalesScreen.
+2025-07-18 08:47:48,909 [INFO] admin logged out from Sales Screen.
+2025-07-18 08:57:22,047 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 08:57:23,566 [INFO] admin opened Sales Screen.
+2025-07-18 08:57:23,570 [INFO] SalesScreen opened.
+2025-07-18 08:57:28,466 [INFO] Added to cart: Coca Cola
+2025-07-18 08:57:29,495 [INFO] Added to cart: Bread - White Loaf
+2025-07-18 08:57:30,939 [INFO] Added to cart: Milk - 1L
+2025-07-18 08:57:33,048 [INFO] Cart placed on hold.
+2025-07-18 08:57:35,195 [INFO] On-hold cart recalled.
+2025-07-18 08:57:37,830 [INFO] Cart placed on hold.
+2025-07-18 08:57:39,255 [INFO] Added to cart: Chicken Breast - 500g
+2025-07-18 08:57:40,314 [INFO] Added to cart: Bread - White Loaf
+2025-07-18 08:57:41,419 [INFO] Added to cart: Bananas - 1kg
+2025-07-18 08:57:41,668 [INFO] Added to cart: Bananas - 1kg
+2025-07-18 08:57:41,834 [INFO] Added to cart: Bananas - 1kg
+2025-07-18 08:57:43,114 [INFO] Cart placed on hold.
+2025-07-18 08:57:44,181 [INFO] On-hold cart recalled.
+2025-07-18 08:57:49,157 [INFO] Checkout complete. Paid 23.60 by Cash.
+2025-07-18 08:57:50,530 [INFO] On-hold cart recalled.
+2025-07-18 08:57:54,442 [INFO] Checkout complete. Paid 23.60 by Cash.
+2025-07-18 08:57:55,528 [INFO] On-hold cart recalled.
+2025-07-18 08:57:58,158 [INFO] On-hold cart recalled.
+2025-07-18 08:58:01,671 [INFO] Checkout complete. Paid 23.60 by Card.
+2025-07-18 08:58:02,928 [INFO] On-hold cart recalled.
+2025-07-18 08:58:07,489 [INFO] User clicked Logout on SalesScreen.
+2025-07-18 08:58:07,597 [INFO] admin logged out from Sales Screen.
+2025-07-18 09:23:47,397 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 09:23:48,693 [INFO] admin opened Sales Screen.
+2025-07-18 09:23:48,698 [INFO] SalesScreen opened.
+2025-07-18 09:23:52,989 [INFO] Added to cart: Milk - 1L
+2025-07-18 09:23:53,723 [INFO] Added to cart: Milk - 1L
+2025-07-18 09:23:54,100 [INFO] Added to cart: Milk - 1L
+2025-07-18 09:23:55,331 [INFO] Cart placed on hold at 2025-07-18 09:23:55 (id=20250718092355329642).
+2025-07-18 09:23:56,904 [INFO] Added to cart: Chicken Breast - 500g
+2025-07-18 09:23:57,350 [INFO] Added to cart: Chicken Breast - 500g
+2025-07-18 09:23:57,697 [INFO] Added to cart: Chicken Breast - 500g
+2025-07-18 09:23:59,648 [INFO] Cart placed on hold at 2025-07-18 09:23:59 (id=20250718092359645562).
+2025-07-18 09:24:17,331 [INFO] Recalled on-hold cart from 2025-07-18 09:23:55 (id=20250718092355329642).
+2025-07-18 09:24:23,346 [INFO] Checkout complete. Paid 13.71 by Cash.
+2025-07-18 09:24:23,346 [INFO] On-hold cart id=20250718092355329642 completed and removed from on-hold list.
+2025-07-18 09:24:30,864 [INFO] Recalled on-hold cart from 2025-07-18 09:23:59 (id=20250718092359645562).
+2025-07-18 09:24:41,345 [INFO] Checkout complete. Paid 28.99 by Card.
+2025-07-18 09:24:41,346 [INFO] On-hold cart id=20250718092359645562 completed and removed from on-hold list.
+2025-07-18 09:24:42,390 [INFO] Recall clicked with no on-hold carts.
+2025-07-18 09:24:52,961 [INFO] User clicked Logout on SalesScreen.
+2025-07-18 09:24:53,065 [INFO] admin logged out from Sales Screen.
+2025-07-18 09:53:38,210 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 09:56:16,250 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 10:06:45,121 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 10:09:22,406 [INFO] Inventory item created: {'name': 'Pepsi 50 Cl', 'barcode': '454544545453', 'category': 'Beverage', 'min_qty': 10, 'max_qty': 100, 'cost_price': 250.0, 'selling_price': 750.0, 'alt_item': 'Coco Cola', 'desc': '', 'active': True}
+2025-07-18 10:09:23,438 [INFO] Inventory item created: {'name': 'Pepsi 50 Cl', 'barcode': '454544545453', 'category': 'Beverage', 'min_qty': 10, 'max_qty': 100, 'cost_price': 250.0, 'selling_price': 750.0, 'alt_item': 'Coco Cola', 'desc': '', 'active': True}
+2025-07-18 10:09:24,239 [INFO] Inventory item created: {'name': 'Pepsi 50 Cl', 'barcode': '454544545453', 'category': 'Beverage', 'min_qty': 10, 'max_qty': 100, 'cost_price': 250.0, 'selling_price': 750.0, 'alt_item': 'Coco Cola', 'desc': '', 'active': True}
+2025-07-18 10:09:25,432 [INFO] Inventory item created: {'name': 'Pepsi 50 Cl', 'barcode': '454544545453', 'category': 'Beverage', 'min_qty': 10, 'max_qty': 100, 'cost_price': 250.0, 'selling_price': 750.0, 'alt_item': 'Coco Cola', 'desc': '', 'active': True}
+2025-07-18 10:09:27,392 [INFO] Inventory item created: {'name': 'Pepsi 50 Cl', 'barcode': '454544545453', 'category': 'Beverage', 'min_qty': 10, 'max_qty': 100, 'cost_price': 250.0, 'selling_price': 750.0, 'alt_item': 'Coco Cola', 'desc': '', 'active': True}
+2025-07-18 10:10:01,958 [INFO] Inventory item created: {'name': 'Pepsi 50 Cl', 'barcode': '454544545453', 'category': 'Beverage', 'min_qty': 10, 'max_qty': 100, 'cost_price': 250.0, 'selling_price': 750.0, 'alt_item': 'Coco Cola', 'desc': '', 'active': True}
+2025-07-18 10:13:34,081 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 10:13:57,309 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 10:13:58,419 [INFO] admin opened Sales Screen.
+2025-07-18 10:13:58,425 [INFO] SalesScreen opened.
+2025-07-18 10:14:07,418 [INFO] User clicked Logout on SalesScreen.
+2025-07-18 10:14:07,553 [INFO] admin logged out from Sales Screen.
+2025-07-18 10:19:42,296 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 10:20:30,583 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 10:20:31,927 [INFO] admin opened Sales Screen.
+2025-07-18 10:20:31,931 [INFO] SalesScreen opened.
+2025-07-18 10:20:42,860 [INFO] Added to cart: Pepsi 50 Cl
+2025-07-18 10:20:49,436 [INFO] Checkout complete. Paid 806.25 by Cash.
+2025-07-18 10:20:51,952 [INFO] User clicked Logout on SalesScreen.
+2025-07-18 10:20:52,120 [INFO] admin logged out from Sales Screen.
+2025-07-18 10:26:26,010 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 10:26:27,710 [INFO] admin opened Sales Screen.
+2025-07-18 10:26:27,716 [INFO] SalesScreen opened.
+2025-07-18 10:26:33,562 [INFO] Added to cart: Pepsi 50 Cl
+2025-07-18 10:27:01,703 [INFO] Checkout complete. Paid 709.50 by Any.
+2025-07-18 10:27:04,056 [INFO] On Hold clicked with empty cart.
+2025-07-18 10:27:06,123 [INFO] Recall clicked with no on-hold carts.
+2025-07-18 10:27:15,438 [INFO] User clicked Back on SalesScreen.
+2025-07-18 10:27:15,569 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-18 10:27:15,573 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 10:27:23,027 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 10:27:59,425 [INFO] admin opened Sales Screen.
+2025-07-18 10:27:59,429 [INFO] SalesScreen opened.
+2025-07-18 10:28:05,054 [INFO] User clicked Back on SalesScreen.
+2025-07-18 10:28:05,206 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-18 10:28:05,236 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 10:44:48,143 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 10:44:49,866 [INFO] admin opened Sales Screen.
+2025-07-18 10:44:49,872 [INFO] SalesScreen opened.
+2025-07-18 10:50:34,671 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 10:50:38,948 [INFO] admin opened Sales Screen.
+2025-07-18 10:50:38,953 [INFO] SalesScreen opened.
+2025-07-18 10:58:18,602 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 10:58:20,067 [INFO] admin opened Sales Screen.
+2025-07-18 10:58:20,072 [INFO] SalesScreen opened.
+2025-07-18 10:58:28,532 [INFO] User clicked Back on SalesScreen.
+2025-07-18 10:58:28,560 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-18 10:58:28,562 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 11:00:29,142 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 11:00:32,314 [INFO] admin opened Sales Screen.
+2025-07-18 11:00:32,319 [INFO] SalesScreen opened.
+2025-07-18 11:00:41,092 [INFO] User clicked Logout on SalesScreen.
+2025-07-18 11:00:41,201 [INFO] admin logged out from Sales Screen.
+2025-07-18 11:01:41,417 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 11:01:42,808 [INFO] admin opened Sales Screen.
+2025-07-18 11:01:42,814 [INFO] SalesScreen opened.
+2025-07-18 11:23:28,020 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 11:23:42,174 [INFO] admin opened Sales Screen.
+2025-07-18 11:23:42,179 [INFO] SalesScreen opened.
+2025-07-18 11:25:54,730 [INFO] User clicked Back on SalesScreen.
+2025-07-18 11:25:54,818 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-18 11:25:54,822 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 11:27:15,685 [INFO] Inventory item created/updated: {'name': '2 Sure Hand & Surface Sanitizer', 'barcode': '6151100151445', 'category': 'Beverage', 'min_qty': 10, 'max_qty': 100, 'cost_price': 599.0, 'selling_price': 1050.0, 'alt_item': '', 'desc': '2 Sure Hand & Surface Sanitizer', 'active': True}
+2025-07-18 11:27:20,090 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 11:27:21,502 [INFO] admin opened Sales Screen.
+2025-07-18 11:27:21,506 [INFO] SalesScreen opened.
+2025-07-18 11:28:09,611 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-07-18 11:28:14,421 [INFO] Checkout complete. Paid 1128.75 by Any.
+2025-07-18 11:28:25,149 [INFO] User clicked Back on SalesScreen.
+2025-07-18 11:28:25,251 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-18 11:28:25,254 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 11:37:14,578 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 11:37:21,745 [INFO] admin opened Sales Screen.
+2025-07-18 11:37:21,748 [INFO] SalesScreen opened.
+2025-07-18 11:37:48,442 [INFO] User clicked Back on SalesScreen.
+2025-07-18 11:37:48,504 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-18 11:37:48,507 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 11:44:19,368 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 11:44:20,575 [INFO] admin opened Sales Screen.
+2025-07-18 11:44:20,580 [INFO] SalesScreen opened.
+2025-07-18 11:44:40,053 [INFO] User clicked Back on SalesScreen.
+2025-07-18 11:44:40,115 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-18 11:44:40,124 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 11:45:42,700 [INFO] Inventory item created/updated: {'name': 'Pepsi 50 Cl', 'barcode': '6151100151445', 'category': 'Beverage', 'min_qty': 10, 'max_qty': 100, 'cost_price': 450.0, 'selling_price': 750.0, 'alt_item': '', 'desc': '', 'active': True}
+2025-07-18 11:45:57,819 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 11:46:22,125 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 11:46:24,527 [INFO] admin opened Sales Screen.
+2025-07-18 11:46:24,532 [INFO] SalesScreen opened.
+2025-07-18 11:47:39,003 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-07-18 11:47:44,269 [INFO] Checkout complete. Paid 1128.75 by Any.
+2025-07-18 11:47:52,305 [INFO] User clicked Back on SalesScreen.
+2025-07-18 11:47:52,473 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-18 11:47:52,483 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 14:14:10,564 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 14:14:11,994 [INFO] admin opened Sales Screen.
+2025-07-18 14:14:11,999 [INFO] SalesScreen opened.
+2025-07-18 14:14:30,842 [INFO] User clicked Back on SalesScreen.
+2025-07-18 14:14:30,994 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-18 14:14:31,033 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 14:15:00,487 [INFO] Inventory item created/updated: {'name': 'Pepsi 50 Cl', 'barcode': '6151100151445', 'category': 'Beverage', 'min_qty': 10, 'max_qty': 100, 'cost_price': 560.0, 'selling_price': 750.0, 'alt_item': '', 'desc': '', 'active': True}
+2025-07-18 14:15:04,700 [INFO] Dashboard shown for user: admin (admin)
+2025-07-18 14:15:07,764 [INFO] admin opened Sales Screen.
+2025-07-18 14:15:07,770 [INFO] SalesScreen opened.
+2025-07-18 14:15:15,399 [INFO] Added to cart: Pepsi 50 Cl
+2025-07-18 14:15:18,314 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-07-18 14:15:24,089 [INFO] Checkout complete. Paid 1935.00 by Any.
+2025-07-18 14:15:27,424 [INFO] User clicked Back on SalesScreen.
+2025-07-18 14:15:27,585 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-18 14:15:27,590 [INFO] Dashboard shown for user: admin (admin)
+2025-07-20 00:39:10,147 [INFO] Database tables created/verified successfully
+2025-07-20 00:39:17,904 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-07-20 00:39:19,468 [INFO] SLICE POS application started successfully
+2025-07-20 00:39:30,114 [INFO] Dashboard shown for user: admin (admin)
+2025-07-20 00:39:57,621 [INFO] Dashboard shown for user: admin (admin)
+2025-07-20 00:39:59,600 [INFO] admin opened Sales Screen.
+2025-07-20 00:39:59,624 [INFO] SalesScreen opened.
+2025-07-20 00:40:17,346 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-07-20 00:40:19,593 [INFO] Added to cart: Pepsi 50 Cl
+2025-07-20 00:40:27,657 [INFO] Checkout complete. Paid 1935.00 by Any.
+2025-07-20 00:40:27,659 [INFO] Receipt saved to file: receipts/receipt_20250720_004027.txt
+2025-07-20 00:40:27,659 [INFO] Receipt printed successfully for order 20250720004027
+2025-07-20 00:40:32,584 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-07-20 00:40:33,112 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-07-20 00:40:33,540 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-07-20 00:40:33,950 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-07-20 00:40:51,510 [INFO] Checkout complete. Paid 4515.00 by Any.
+2025-07-20 00:40:51,514 [INFO] Receipt saved to file: receipts/receipt_20250720_004051.txt
+2025-07-20 00:40:51,514 [INFO] Receipt printed successfully for order 20250720004051
+2025-07-20 00:41:07,139 [INFO] User clicked Back on SalesScreen.
+2025-07-20 00:41:07,828 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-20 00:41:07,837 [INFO] Dashboard shown for user: admin (admin)
+2025-07-20 00:51:28,844 [INFO] Database tables created/verified successfully
+2025-07-20 00:51:30,480 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-07-20 00:51:30,793 [INFO] SLICE POS application started successfully
+2025-07-20 00:51:48,830 [INFO] Dashboard shown for user: admin (admin)
+2025-07-20 00:51:51,388 [INFO] admin opened Sales Screen.
+2025-07-20 00:51:51,395 [INFO] SalesScreen opened.
+2025-07-20 00:51:55,976 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-07-20 00:52:15,694 [INFO] Checkout complete. Paid 967.50 by Any.
+2025-07-20 00:52:15,694 [INFO] Receipt saved to file: receipts/receipt_20250720_005215.txt
+2025-07-20 00:52:15,702 [INFO] Receipt printed successfully for order 20250720005215
+2025-07-20 00:52:23,244 [INFO] User clicked Back on SalesScreen.
+2025-07-20 00:52:23,316 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-20 00:52:23,324 [INFO] Dashboard shown for user: admin (admin)
+2025-07-20 01:04:13,602 [INFO] Database tables created/verified successfully
+2025-07-20 01:04:21,114 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-07-20 01:04:23,583 [INFO] SLICE POS application started successfully
+2025-07-20 01:04:33,798 [INFO] Dashboard shown for user: admin (admin)
+2025-07-20 01:04:36,667 [INFO] admin opened Sales Screen.
+2025-07-20 01:04:36,698 [INFO] SalesScreen opened.
+2025-07-20 01:04:41,281 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-07-20 01:04:50,691 [INFO] Checkout complete. Paid 1128.75 by Any.
+2025-07-20 01:05:08,271 [INFO] Selected printer: Microsoft Print to PDF (Windows)
+2025-07-20 01:05:12,571 [INFO] Receipt sent to Windows printer: Microsoft Print to PDF
+2025-07-20 01:05:12,578 [INFO] Receipt printed successfully for order 20250720010450
+2025-07-20 01:33:18,368 [INFO] Database tables created/verified successfully
+2025-07-20 01:33:39,420 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-07-20 01:33:42,216 [INFO] SLICE POS application started successfully
+2025-07-20 01:34:01,197 [INFO] Dashboard shown for user: admin (admin)
+2025-07-20 01:34:06,781 [INFO] admin opened Sales Screen.
+2025-07-20 01:34:06,819 [INFO] SalesScreen opened.
+2025-07-20 01:34:13,925 [INFO] Added to cart: Pepsi 50 Cl
+2025-07-20 01:34:15,781 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-07-20 01:35:56,432 [INFO] Cart placed on hold at 2025-07-20 01:35:56 (id=20250720013556311439).
+2025-07-20 01:36:02,508 [INFO] User clicked Back on SalesScreen.
+2025-07-20 01:36:03,160 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-20 01:36:03,207 [INFO] Dashboard shown for user: admin (admin)
+2025-07-20 01:59:38,513 [INFO] Database tables created/verified successfully
+2025-07-20 01:59:40,628 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-07-20 01:59:41,057 [INFO] SLICE POS application started successfully
+2025-07-20 02:00:00,632 [INFO] Dashboard shown for user: admin (admin)
+2025-07-20 02:00:06,459 [INFO] admin opened Sales Screen.
+2025-07-20 02:00:06,469 [INFO] SalesScreen opened.
+2025-07-20 02:00:09,761 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-07-20 02:01:45,035 [INFO] Selected printer: Save to File (File)
+2025-07-20 02:01:45,038 [INFO] Receipt saved to file: receipts/receipt_20250720_020145.txt
+2025-07-20 02:01:47,451 [INFO] Payment completed successfully. Order ID: 20250720020108
+2025-07-20 02:01:49,066 [INFO] Payment completed: {'method': 'Cash', 'cash_received': 1500.0, 'change': 371.25, 'order_id': '20250720020108', 'timestamp': '2025-07-20 02:01:08'}
+2025-07-20 02:01:57,465 [INFO] Added to cart: Pepsi 50 Cl
+2025-07-20 02:02:00,937 [INFO] Recall clicked with no on-hold carts.
+2025-07-20 02:02:34,314 [INFO] Selected printer: PDF Printer (PDF)
+2025-07-20 02:02:35,153 [INFO] PDF receipt created: receipts/receipt_20250720_020235.pdf
+2025-07-20 02:02:38,430 [INFO] Payment completed successfully. Order ID: 20250720020226
+2025-07-20 02:02:41,339 [INFO] Payment completed: {'method': 'Cash', 'cash_received': 900.0, 'change': 93.75, 'order_id': '20250720020226', 'timestamp': '2025-07-20 02:02:26'}
+2025-07-20 02:02:44,284 [INFO] User clicked Back on SalesScreen.
+2025-07-20 02:02:44,675 [INFO] admin returned to Dashboard from Sales Screen.
+2025-07-20 02:02:44,707 [INFO] Dashboard shown for user: admin (admin)

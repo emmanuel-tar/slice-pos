@@ -1,0 +1,24 @@
+{
+  "default_printer": {
+    "name": "PDF Printer",
+    "type": "PDF",
+    "description": "Save receipts as PDF files"
+  },
+  "receipt_format": "PDF",
+  "auto_open_receipt": true,
+  "receipt_folder": "receipts",
+  "company_info": {
+    "name": "SLICE POS",
+    "address": "123 Business Street",
+    "phone": "+1-555-0123",
+    "email": "info@slicepos.com",
+    "website": "www.slicepos.com"
+  },
+  "receipt_template": {
+    "show_logo": true,
+    "show_barcode": true,
+    "show_tax_details": true,
+    "show_payment_details": true,
+    "footer_message": "Thank you for your purchase!"
+  }
+}
