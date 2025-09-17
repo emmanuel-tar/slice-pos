@@ -10,12 +10,10 @@ from models.item_model import get_all_items, get_categories
 import sqlite3
 from database.db_connection import connect
 
-class SalesScreen(ctk.CTkToplevel):
+class SalesScreen(ctk.CTkFrame):
     def __init__(self, master=None, on_back=None, on_logout=None):
         super().__init__(master)
-        self.title("Sales Screen")
-        self.geometry("1200x700")
-        self.configure(padx=20, pady=20)
+        self.pack(fill="both", expand=True)
         self.grid_columnconfigure((0, 1), weight=1)
 
         self.on_back = on_back
@@ -187,6 +185,19 @@ class SalesScreen(ctk.CTkToplevel):
         self.refresh_cart_display()
         self.update_totals()
 
+    def increase_qty(self, item):
+        item["qty"] += 1
+        self.refresh_cart_display()
+        self.update_totals()
+
+    def decrease_qty(self, item):
+        if item["qty"] > 1:
+            item["qty"] -= 1
+        else:
+            self.cart.remove(item)
+        self.refresh_cart_display()
+        self.update_totals()
+
     def refresh_cart_display(self):
         for widget in self.cart_table_frame.winfo_children():
             widget.destroy()
@@ -200,7 +211,15 @@ class SalesScreen(ctk.CTkToplevel):
             row_frame = ctk.CTkFrame(self.cart_table_frame)
             row_frame.pack(fill="x")
             ctk.CTkLabel(row_frame, text=item["name"], width=12).grid(row=0, column=0, padx=2, pady=2)
-            ctk.CTkLabel(row_frame, text=str(item["qty"]), width=6).grid(row=0, column=1, padx=2, pady=2)
+            # Qty with buttons
+            qty_frame = ctk.CTkFrame(row_frame)
+            qty_frame.grid(row=0, column=1, padx=2, pady=2)
+            minus_btn = ctk.CTkButton(qty_frame, text="-", width=25, height=25, command=lambda i=item: self.decrease_qty(i))
+            minus_btn.pack(side="left", padx=1)
+            qty_label = ctk.CTkLabel(qty_frame, text=str(item["qty"]), width=30)
+            qty_label.pack(side="left", padx=1)
+            plus_btn = ctk.CTkButton(qty_frame, text="+", width=25, height=25, command=lambda i=item: self.increase_qty(i))
+            plus_btn.pack(side="left", padx=1)
             ctk.CTkLabel(row_frame, text=f"${item['price']:.2f}", width=10).grid(row=0, column=2, padx=2, pady=2)
             ctk.CTkLabel(row_frame, text=f"${item['qty']*item['price']:.2f}", width=12).grid(row=0, column=3, padx=2, pady=2)
 

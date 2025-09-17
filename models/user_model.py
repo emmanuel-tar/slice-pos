@@ -20,3 +20,11 @@ def create_default_admin():
                        (DEFAULT_ADMIN["username"], DEFAULT_ADMIN["password"], DEFAULT_ADMIN["role"]))
         conn.commit()
     conn.close()
+
+def get_all_users():
+    conn = connect()
+    cursor = conn.cursor()
+    cursor.execute("SELECT id, username, role FROM users")
+    users = cursor.fetchall()
+    conn.close()
+    return users

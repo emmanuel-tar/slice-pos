@@ -248,3 +248,261 @@
 2025-07-20 02:02:44,284 [INFO] User clicked Back on SalesScreen.
 2025-07-20 02:02:44,675 [INFO] admin returned to Dashboard from Sales Screen.
 2025-07-20 02:02:44,707 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 13:21:28,958 [INFO] Database tables created/verified successfully
+2025-09-16 13:21:29,235 [WARNING] escpos library not available. USB printing disabled.
+2025-09-16 13:21:29,235 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-16 13:21:30,871 [INFO] SLICE POS application started successfully
+2025-09-16 13:22:08,890 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 13:22:17,983 [INFO] admin opened Sales Screen.
+2025-09-16 13:22:18,040 [INFO] SalesScreen opened.
+2025-09-16 13:22:30,220 [INFO] Added to cart: Pepsi 50 Cl
+2025-09-16 13:22:32,086 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-09-16 13:22:39,577 [INFO] Cart placed on hold at 2025-09-16 13:22:39 (id=20250916132239479753).
+2025-09-16 13:22:43,980 [INFO] Recalled on-hold cart from 2025-09-16 13:22:39 (id=20250916132239479753).
+2025-09-16 13:23:24,597 [INFO] Selected printer: PDF Printer (PDF)
+2025-09-16 13:23:27,689 [INFO] Receipt saved to file: receipts/receipt_20250916_132327.txt
+2025-09-16 13:23:29,447 [INFO] Payment completed successfully. Order ID: 20250916132320
+2025-09-16 13:23:31,091 [INFO] Payment completed: {'method': 'Cash', 'cash_received': 2000.0, 'change': 65.0, 'order_id': '20250916132320', 'timestamp': '2025-09-16 13:23:20'}
+2025-09-16 13:23:31,091 [INFO] On-hold cart id=20250916132239479753 completed and removed from on-hold list.
+2025-09-16 13:23:34,208 [INFO] User clicked Back on SalesScreen.
+2025-09-16 13:23:34,385 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-16 13:23:34,423 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 13:27:57,964 [INFO] Database tables created/verified successfully
+2025-09-16 13:27:57,973 [WARNING] escpos library not available. USB printing disabled.
+2025-09-16 13:27:57,973 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-16 13:27:58,300 [INFO] SLICE POS application started successfully
+2025-09-16 13:28:09,903 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 13:28:11,336 [INFO] admin opened Sales Screen.
+2025-09-16 13:28:11,341 [INFO] SalesScreen opened.
+2025-09-16 13:28:25,766 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-09-16 13:28:59,127 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-09-16 13:29:34,163 [INFO] Database tables created/verified successfully
+2025-09-16 13:29:34,170 [WARNING] escpos library not available. USB printing disabled.
+2025-09-16 13:29:34,170 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-16 13:29:34,398 [INFO] SLICE POS application started successfully
+2025-09-16 13:29:44,256 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 13:29:47,560 [INFO] admin opened Sales Screen.
+2025-09-16 13:29:47,566 [INFO] SalesScreen opened.
+2025-09-16 13:29:52,987 [INFO] User clicked Back on SalesScreen.
+2025-09-16 13:29:53,099 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-16 13:29:53,106 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 13:29:55,976 [INFO] admin opened Sales Screen.
+2025-09-16 13:29:55,982 [INFO] SalesScreen opened.
+2025-09-16 13:30:02,357 [INFO] User clicked Back on SalesScreen.
+2025-09-16 13:30:02,636 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-16 13:30:02,638 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 13:34:29,693 [INFO] Database tables created/verified successfully
+2025-09-16 13:34:29,701 [WARNING] escpos library not available. USB printing disabled.
+2025-09-16 13:34:29,701 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-16 13:34:30,218 [INFO] SLICE POS application started successfully
+2025-09-16 13:34:43,566 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 13:34:45,220 [INFO] admin opened Sales Screen.
+2025-09-16 13:38:35,798 [INFO] Database tables created/verified successfully
+2025-09-16 13:38:35,808 [WARNING] escpos library not available. USB printing disabled.
+2025-09-16 13:38:35,808 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-16 13:38:36,772 [INFO] SLICE POS application started successfully
+2025-09-16 13:38:46,494 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 13:38:47,757 [INFO] admin opened Sales Screen.
+2025-09-16 13:38:47,759 [INFO] SalesScreen opened.
+2025-09-16 13:38:53,211 [INFO] User clicked Back on SalesScreen.
+2025-09-16 13:38:53,304 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-16 13:38:53,308 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 13:38:54,618 [INFO] admin opened Sales Screen.
+2025-09-16 13:38:54,621 [INFO] SalesScreen opened.
+2025-09-16 13:39:00,983 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-09-16 13:39:01,778 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-09-16 13:39:29,343 [INFO] Selected printer: Save to File (File)
+2025-09-16 13:39:29,349 [INFO] Receipt saved to file: receipts/receipt_20250916_133929.txt
+2025-09-16 13:39:31,246 [INFO] Payment completed successfully. Order ID: 20250916133925
+2025-09-16 13:39:32,968 [INFO] Payment completed: {'method': 'Mobile Money', 'cash_received': 100.0, 'change': 0, 'order_id': '20250916133925', 'timestamp': '2025-09-16 13:39:25'}
+2025-09-16 13:39:39,861 [INFO] User clicked Back on SalesScreen.
+2025-09-16 13:39:39,943 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-16 13:39:39,945 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 13:59:18,932 [INFO] Database tables created/verified successfully
+2025-09-16 13:59:18,938 [WARNING] escpos library not available. USB printing disabled.
+2025-09-16 13:59:18,939 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-16 13:59:19,181 [INFO] SLICE POS application started successfully
+2025-09-16 13:59:30,276 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 13:59:34,345 [INFO] admin opened Sales Screen.
+2025-09-16 13:59:34,350 [INFO] SalesScreen opened.
+2025-09-16 13:59:36,587 [INFO] User clicked Back on SalesScreen.
+2025-09-16 13:59:36,670 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-16 13:59:36,674 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 13:59:37,935 [INFO] admin opened Purchase Screen.
+2025-09-16 14:01:41,806 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-16 14:01:41,811 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 14:01:45,718 [INFO] admin opened Supplier Management.
+2025-09-16 14:01:48,423 [INFO] admin returned to Dashboard from Supplier Management.
+2025-09-16 14:01:48,442 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 14:01:50,999 [INFO] admin opened Customer Management.
+2025-09-16 14:01:53,035 [INFO] admin returned to Dashboard from Customer Management.
+2025-09-16 14:01:53,038 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 14:17:51,816 [INFO] Database tables created/verified successfully
+2025-09-16 14:17:51,826 [WARNING] escpos library not available. USB printing disabled.
+2025-09-16 14:17:51,826 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-16 14:17:52,106 [INFO] SLICE POS application started successfully
+2025-09-16 14:18:03,618 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 14:18:06,677 [INFO] admin opened Purchase Screen.
+2025-09-16 14:19:37,171 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-16 14:19:37,179 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 14:19:39,276 [INFO] admin opened Sales Screen.
+2025-09-16 14:19:39,300 [INFO] SalesScreen opened.
+2025-09-16 14:19:44,735 [INFO] User clicked Back on SalesScreen.
+2025-09-16 14:19:44,807 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-16 14:19:44,811 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 14:19:46,347 [INFO] admin opened Purchase Screen.
+2025-09-16 14:19:53,657 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-16 14:19:53,661 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 14:20:04,764 [INFO] admin opened Purchase Screen.
+2025-09-16 14:33:30,659 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-16 14:33:30,664 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 15:11:15,512 [INFO] admin opened Purchase Screen.
+2025-09-16 15:11:24,592 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-16 15:11:24,594 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 15:11:37,574 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 15:43:28,880 [INFO] Database tables created/verified successfully
+2025-09-16 15:43:28,908 [WARNING] escpos library not available. USB printing disabled.
+2025-09-16 15:43:28,908 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-16 15:43:29,342 [INFO] SLICE POS application started successfully
+2025-09-16 15:43:40,641 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 15:43:46,622 [INFO] admin opened Sales Screen.
+2025-09-16 15:43:46,624 [INFO] SalesScreen opened.
+2025-09-16 15:43:49,431 [INFO] User clicked Back on SalesScreen.
+2025-09-16 15:43:49,543 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-16 15:43:49,549 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 15:43:51,329 [INFO] admin opened Purchase Screen.
+2025-09-16 15:44:22,855 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-16 15:44:22,860 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 16:11:59,677 [INFO] Database tables created/verified successfully
+2025-09-16 16:11:59,687 [WARNING] escpos library not available. USB printing disabled.
+2025-09-16 16:11:59,687 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-16 16:12:00,058 [INFO] SLICE POS application started successfully
+2025-09-16 16:12:11,534 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 16:12:15,451 [INFO] admin opened Purchase Screen.
+2025-09-16 16:12:32,179 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-16 16:12:32,189 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 16:12:34,397 [INFO] admin opened Purchase Screen.
+2025-09-16 16:12:48,104 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-16 16:12:48,107 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 16:14:49,169 [INFO] Database tables created/verified successfully
+2025-09-16 16:14:49,177 [WARNING] escpos library not available. USB printing disabled.
+2025-09-16 16:14:49,177 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-16 16:14:49,437 [INFO] SLICE POS application started successfully
+2025-09-16 16:15:06,214 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 16:15:07,304 [INFO] admin opened Purchase Screen.
+2025-09-16 20:42:23,596 [INFO] Database tables created/verified successfully
+2025-09-16 20:42:23,606 [WARNING] escpos library not available. USB printing disabled.
+2025-09-16 20:42:23,606 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-16 20:42:24,009 [INFO] SLICE POS application started successfully
+2025-09-16 20:42:37,671 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 20:42:41,623 [INFO] admin opened Sales Screen.
+2025-09-16 20:42:41,625 [INFO] SalesScreen opened.
+2025-09-16 20:42:48,724 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-09-16 20:43:05,824 [INFO] User clicked Back on SalesScreen.
+2025-09-16 20:43:05,886 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-16 20:43:05,889 [INFO] Dashboard shown for user: admin (admin)
+2025-09-16 20:43:06,879 [INFO] admin opened Purchase Screen.
+2025-09-17 08:03:56,486 [INFO] Database tables created/verified successfully
+2025-09-17 08:03:56,497 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 08:03:56,497 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 08:03:56,886 [INFO] SLICE POS application started successfully
+2025-09-17 08:04:05,282 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 08:04:08,932 [INFO] admin opened Purchase Screen.
+2025-09-17 08:05:50,655 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-17 08:05:50,661 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 08:05:52,040 [INFO] admin opened Sales Screen.
+2025-09-17 08:05:52,042 [INFO] SalesScreen opened.
+2025-09-17 08:05:54,877 [INFO] User clicked Back on SalesScreen.
+2025-09-17 08:05:54,934 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-17 08:05:54,938 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 08:07:41,757 [INFO] Inventory item created/updated: {'name': 'Fanta 60cl', 'barcode': '5449000002938', 'category': 'Beverage', 'min_qty': 10, 'max_qty': 1000, 'cost_price': 350.0, 'selling_price': 750.0, 'alt_item': '', 'desc': 'Fanta 60cl', 'active': True}
+2025-09-17 08:09:18,067 [INFO] Inventory item created/updated: {'name': 'Air Wick Max Spray', 'barcode': '066018800681', 'category': 'Beverage', 'min_qty': 10, 'max_qty': 999, 'cost_price': 2100.0, 'selling_price': 3500.0, 'alt_item': '', 'desc': 'Air Wick Max Spray  Pure', 'active': True}
+2025-09-17 08:09:19,215 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 08:09:27,082 [INFO] admin opened Sales Screen.
+2025-09-17 08:09:27,085 [INFO] SalesScreen opened.
+2025-09-17 08:09:35,021 [INFO] Added to cart: Pepsi 50 Cl
+2025-09-17 08:09:36,451 [INFO] Added to cart: Air Wick Max Spray
+2025-09-17 08:09:37,742 [INFO] Added to cart: 2 Sure Hand & Surface Sanitizer
+2025-09-17 08:09:39,057 [INFO] Added to cart: Fanta 60cl
+2025-09-17 08:10:09,046 [INFO] Added to cart: Fanta 60cl
+2025-09-17 08:10:13,237 [INFO] Added to cart: Air Wick Max Spray
+2025-09-17 08:10:19,185 [INFO] Added to cart: Fanta 60cl
+2025-09-17 08:10:20,250 [INFO] Added to cart: Fanta 60cl
+2025-09-17 08:10:26,171 [INFO] Added to cart: Fanta 60cl
+2025-09-17 08:10:27,184 [INFO] Added to cart: Fanta 60cl
+2025-09-17 08:10:27,987 [INFO] Added to cart: Fanta 60cl
+2025-09-17 08:10:28,747 [INFO] Added to cart: Fanta 60cl
+2025-09-17 08:10:30,412 [INFO] Added to cart: Fanta 60cl
+2025-09-17 08:10:31,528 [INFO] Added to cart: Fanta 60cl
+2025-09-17 08:10:36,461 [INFO] Added to cart: Air Wick Max Spray
+2025-09-17 08:10:37,192 [INFO] Added to cart: Air Wick Max Spray
+2025-09-17 08:10:37,734 [INFO] Added to cart: Air Wick Max Spray
+2025-09-17 08:10:38,864 [INFO] Added to cart: Air Wick Max Spray
+2025-09-17 08:10:40,027 [INFO] Added to cart: Air Wick Max Spray
+2025-09-17 08:10:41,521 [INFO] Added to cart: Air Wick Max Spray
+2025-09-17 08:10:47,547 [INFO] User clicked Back on SalesScreen.
+2025-09-17 08:10:47,649 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-17 08:10:47,653 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 08:10:49,410 [INFO] admin opened Purchase Screen.
+2025-09-17 08:25:40,068 [INFO] Database tables created/verified successfully
+2025-09-17 08:25:40,077 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 08:25:40,078 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 08:25:40,348 [INFO] SLICE POS application started successfully
+2025-09-17 08:26:01,221 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 08:26:09,255 [INFO] admin opened Purchase Screen.
+2025-09-17 08:53:08,938 [INFO] Database tables created/verified successfully
+2025-09-17 08:53:08,947 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 08:53:08,947 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 08:53:09,213 [INFO] SLICE POS application started successfully
+2025-09-17 08:53:19,365 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 08:53:20,495 [INFO] admin opened Purchase Screen.
+2025-09-17 09:04:44,475 [INFO] Database tables created/verified successfully
+2025-09-17 09:04:44,485 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 09:04:44,485 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 09:04:44,751 [INFO] SLICE POS application started successfully
+2025-09-17 09:04:55,675 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 09:04:56,830 [INFO] admin opened Purchase Screen.
+2025-09-17 09:05:09,336 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-17 09:05:09,345 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 09:05:11,383 [INFO] admin opened Sales Screen.
+2025-09-17 09:05:11,386 [INFO] SalesScreen opened.
+2025-09-17 09:05:22,495 [INFO] Added to cart: Fanta 60cl
+2025-09-17 09:05:31,819 [INFO] Added to cart: Fanta 60cl
+2025-09-17 09:05:37,219 [INFO] User clicked Back on SalesScreen.
+2025-09-17 09:05:37,306 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-17 09:05:37,309 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 09:05:38,827 [INFO] admin opened Purchase Screen.
+2025-09-17 09:50:33,666 [INFO] Database tables created/verified successfully
+2025-09-17 09:50:33,676 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 09:50:33,676 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 09:50:34,025 [INFO] SLICE POS application started successfully
+2025-09-17 09:50:45,644 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 09:50:48,866 [INFO] admin opened Purchase Screen.
+2025-09-17 09:52:01,691 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-17 09:52:01,699 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 09:52:03,384 [INFO] admin opened Sales Screen.
+2025-09-17 09:52:03,386 [INFO] SalesScreen opened.
+2025-09-17 09:52:18,421 [INFO] Added to cart: Fanta 60cl
+2025-09-17 10:23:59,992 [INFO] User clicked Back on SalesScreen.
+2025-09-17 10:24:00,115 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-17 10:24:00,125 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 11:24:28,564 [INFO] Database tables created/verified successfully
+2025-09-17 11:24:28,573 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 11:24:28,573 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 11:24:28,876 [INFO] SLICE POS application started successfully
+2025-09-17 11:24:39,898 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 11:24:43,056 [INFO] admin opened Purchase Screen.
+2025-09-17 11:25:06,776 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-17 11:25:06,781 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 12:59:59,082 [INFO] Database tables created/verified successfully
+2025-09-17 12:59:59,094 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 12:59:59,094 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 12:59:59,533 [INFO] SLICE POS application started successfully
+2025-09-17 13:00:08,282 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 13:00:09,578 [INFO] admin opened Purchase Screen.
+2025-09-17 13:00:50,344 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-17 13:00:50,344 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 13:01:40,841 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 13:01:53,843 [INFO] admin opened Purchase Screen.
+2025-09-17 13:02:25,880 [INFO] admin returned to Dashboard from Purchase Screen.
+2025-09-17 13:02:25,880 [INFO] Dashboard shown for user: admin (admin)

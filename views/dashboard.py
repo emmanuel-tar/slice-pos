@@ -172,7 +172,15 @@ class DashboardView(ctk.CTkFrame):
 
 
     def open_purchase(self):
-        messagebox.showinfo("Purchase", "Open Purchase Module (to build).")
+        self.pack_forget()
+        logging.info(f"{self.user_data['username']} opened Purchase Screen.")
+        def back_to_dashboard():
+            for widget in self.master.winfo_children():
+                widget.destroy()
+            logging.info(f"{self.user_data['username']} returned to Dashboard from Purchase Screen.")
+            DashboardView(self.master, self.user_data)
+        from views.purchase_view import PurchaseView
+        PurchaseView(self.master, on_back=back_to_dashboard)
 
     def open_employees(self):
         messagebox.showinfo("Employees", "Open Employee Management (to build).")
@@ -181,10 +189,26 @@ class DashboardView(ctk.CTkFrame):
         messagebox.showinfo("Reports", "Open Reports Dashboard (to build).")
 
     def open_customers(self):
-        messagebox.showinfo("Customers", "Open Customer Module (to build).")
+        self.pack_forget()
+        logging.info(f"{self.user_data['username']} opened Customer Management.")
+        def back_to_dashboard():
+            for widget in self.master.winfo_children():
+                widget.destroy()
+            logging.info(f"{self.user_data['username']} returned to Dashboard from Customer Management.")
+            DashboardView(self.master, self.user_data)
+        from views.customer_view import CustomerView
+        CustomerView(self.master, on_back=back_to_dashboard)
 
     def open_suppliers(self):
-        messagebox.showinfo("Suppliers", "Open Supplier Management (to build).")
+        self.pack_forget()
+        logging.info(f"{self.user_data['username']} opened Supplier Management.")
+        def back_to_dashboard():
+            for widget in self.master.winfo_children():
+                widget.destroy()
+            logging.info(f"{self.user_data['username']} returned to Dashboard from Supplier Management.")
+            DashboardView(self.master, self.user_data)
+        from views.supplier_view import SupplierView
+        SupplierView(self.master, on_back=back_to_dashboard)
 
     def open_printer_config(self):
         """Open printer configuration screen"""
