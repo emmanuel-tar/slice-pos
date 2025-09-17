@@ -56,5 +56,112 @@ def create_tables():
         )
     """)
 
+    # Suppliers Table
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS suppliers (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            name TEXT,
+            contact TEXT,
+            address TEXT,
+            phone TEXT,
+            email TEXT
+        )
+    """)
+
+    # Customers Table
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS customers (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            name TEXT,
+            contact TEXT,
+            address TEXT,
+            phone TEXT,
+            email TEXT
+        )
+    """)
+
+    # Purchase Orders Table
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS purchase_orders (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            supplier_id INTEGER,
+            customer_id INTEGER,
+            employee_id INTEGER,
+            date TEXT,
+            due_date TEXT,
+            warehouse TEXT,
+            currency TEXT,
+            transaction_type TEXT,
+            items TEXT,
+            total REAL,
+            status TEXT,
+            payment_status TEXT DEFAULT 'Unpaid',
+            notes TEXT,
+            FOREIGN KEY (supplier_id) REFERENCES suppliers (id),
+            FOREIGN KEY (customer_id) REFERENCES customers (id),
+            FOREIGN KEY (employee_id) REFERENCES users (id)
+        )
+    """)
+
+    # Purchase Order Items Table
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS purchase_order_items (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            order_id INTEGER,
+            item_id INTEGER,
+            qty_ordered INTEGER,
+            qty_received INTEGER DEFAULT 0,
+            unit_cost REAL,
+            tax REAL DEFAULT 0,
+            discount REAL DEFAULT 0,
+            FOREIGN KEY (order_id) REFERENCES purchase_orders (id),
+            FOREIGN KEY (item_id) REFERENCES items (id)
+        )
+    """)
+
+    # Purchase Payments Table
+    cursor.execute("""
+        CREATE TABLE IF NOT EXISTS purchase_payments (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            order_id INTEGER,
+            amount REAL,
+            method TEXT,
+            date TEXT,
+            reference TEXT,
+            notes TEXT,
+            FOREIGN KEY (order_id) REFERENCES purchase_orders (id)
+        )
+    """)
+
+    # Add new columns to existing purchase_orders if they don't exist
+    try:
+        cursor.execute("ALTER TABLE purchase_orders ADD COLUMN employee_id INTEGER REFERENCES users (id)")
+    except Exception:
+        pass
+    try:
+        cursor.execute("ALTER TABLE purchase_orders ADD COLUMN due_date TEXT")
+    except Exception:
+        pass
+    try:
+        cursor.execute("ALTER TABLE purchase_orders ADD COLUMN warehouse TEXT")
+    except Exception:
+        pass
+    try:
+        cursor.execute("ALTER TABLE purchase_orders ADD COLUMN currency TEXT")
+    except Exception:
+        pass
+    try:
+        cursor.execute("ALTER TABLE purchase_orders ADD COLUMN transaction_type TEXT")
+    except Exception:
+        pass
+    try:
+        cursor.execute("ALTER TABLE purchase_orders ADD COLUMN payment_status TEXT DEFAULT 'Unpaid'")
+    except Exception:
+        pass
+    try:
+        cursor.execute("ALTER TABLE purchase_orders ADD COLUMN notes TEXT")
+    except Exception:
+        pass
+
     conn.commit()
     conn.close()
