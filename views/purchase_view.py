@@ -29,8 +29,7 @@ class PurchaseView(ctk.CTkScrollableFrame):
         self.currency_symbols = {"Naira": "₦", "Euro": "€", "Dollar": "$"}
         self.selected_currency = None
 
-        self.transaction_types = ["Purchase Order", "Invoice"]
-        self.selected_transaction_type = None
+        self.selected_transaction_type = "Purchase Order"
 
         self.transaction_date = datetime.datetime.now()
 
@@ -39,74 +38,46 @@ class PurchaseView(ctk.CTkScrollableFrame):
         self.load_employees()
 
     def _build_ui(self):
-        # Top bar with back button and new transaction horizontally
+        # Top bar with back, new, and preview history buttons horizontally
         top_bar = ctk.CTkFrame(self)
         top_bar.pack(fill="x", pady=10, padx=10)
         back_btn = ctk.CTkButton(top_bar, text="Back", command=self.handle_back, width=100, fg_color="#3b82f6", text_color="white", hover_color="#2563eb", font=("Arial", 12, "bold"))
         back_btn.pack(side="left", padx=(0, 10))
-        new_transaction_btn = ctk.CTkButton(top_bar, text="New Transaction", command=self.new_transaction, width=150, fg_color="#3b82f6", text_color="white", hover_color="#2563eb", font=("Arial", 12, "bold"))
-        new_transaction_btn.pack(side="left")
+        new_transaction_btn = ctk.CTkButton(top_bar, text="New", command=self.new_transaction, width=100, fg_color="#3b82f6", text_color="white", hover_color="#2563eb", font=("Arial", 12, "bold"))
+        new_transaction_btn.pack(side="left", padx=(0, 10))
+        preview_history_btn = ctk.CTkButton(top_bar, text="Preview History", command=self.show_purchase_history, width=150, fg_color="#3b82f6", text_color="white", hover_color="#2563eb", font=("Arial", 12, "bold"))
+        preview_history_btn.pack(side="left")
 
-        # Button frame for additional features horizontally
-        button_frame = ctk.CTkFrame(self)
-        button_frame.pack(fill="x", padx=10, pady=5)
-        report_btn = ctk.CTkButton(button_frame, text="Purchase History Report", command=self.show_purchase_history, width=200, fg_color="#3b82f6", text_color="white", hover_color="#2563eb", font=("Arial", 12, "bold"))
-        report_btn.pack(side="left", padx=(0, 10))
-        settings_btn = ctk.CTkButton(button_frame, text="Settings", command=self.settings, width=100, fg_color="#3b82f6", text_color="white", hover_color="#2563eb", font=("Arial", 12, "bold"))
-        settings_btn.pack(side="left")
 
-        # Info frame with all controls in one horizontal row
+
+        # Info frame with all fields in a single row
         info_frame = ctk.CTkFrame(self)
         info_frame.pack(fill="x", padx=10, pady=5)
 
-        # Use grid with one row and multiple columns for horizontal layout
-        # Supplier label and combobox
-        ctk.CTkLabel(info_frame, text="Supplier:", font=("Arial", 12, "bold")).grid(row=0, column=0, padx=(0,5), pady=5, sticky="w")
+        ctk.CTkLabel(info_frame, text="Supplier:", font=("Arial", 12, "bold")).pack(side="left", padx=(0,5))
         self.supplier_combobox = ctk.CTkComboBox(info_frame, values=[], width=150, command=self.on_supplier_select)
-        self.supplier_combobox.grid(row=0, column=1, padx=(0,15), pady=5)
-
-        # New Supplier button
+        self.supplier_combobox.pack(side="left", padx=(0,10))
         self.new_supplier_btn = ctk.CTkButton(info_frame, text="New Supplier", command=self.add_new_supplier, width=120, fg_color="#3b82f6", text_color="white", hover_color="#2563eb", font=("Arial", 12, "bold"))
-        self.new_supplier_btn.grid(row=0, column=2, padx=(0,15), pady=5)
-
-        # Date label and DateEntry widget from tkcalendar
-        ctk.CTkLabel(info_frame, text="Date:", font=("Arial", 12, "bold")).grid(row=0, column=3, padx=(0,5), pady=5, sticky="w")
+        self.new_supplier_btn.pack(side="left", padx=(0,10))
+        ctk.CTkLabel(info_frame, text="Date:", font=("Arial", 12, "bold")).pack(side="left", padx=(0,5))
         self.date_entry = DateEntry(info_frame, width=15, background='darkblue', foreground='white', borderwidth=2, date_pattern='yyyy-MM-dd')
-        self.date_entry.grid(row=0, column=4, padx=(0,15), pady=5)
+        self.date_entry.pack(side="left", padx=(0,10))
         self.date_entry.set_date(self.transaction_date)
-
-        # Employee label and combobox
-        ctk.CTkLabel(info_frame, text="Employee:", font=("Arial", 12, "bold")).grid(row=0, column=5, padx=(0,5), pady=5, sticky="w")
+        ctk.CTkLabel(info_frame, text="Employee:", font=("Arial", 12, "bold")).pack(side="left", padx=(0,5))
         self.employee_combobox = ctk.CTkComboBox(info_frame, values=[], width=150, command=self.on_employee_select)
-        self.employee_combobox.grid(row=0, column=6, padx=(0,15), pady=5)
-
-        # Warehouse label and combobox
-        ctk.CTkLabel(info_frame, text="Warehouse:", font=("Arial", 12, "bold")).grid(row=0, column=7, padx=(0,5), pady=5, sticky="w")
+        self.employee_combobox.pack(side="left", padx=(0,10))
+        ctk.CTkLabel(info_frame, text="Warehouse:", font=("Arial", 12, "bold")).pack(side="left", padx=(0,5))
         self.warehouse_combobox = ctk.CTkComboBox(info_frame, values=self.warehouses, width=150, command=self.on_warehouse_select)
-        self.warehouse_combobox.grid(row=0, column=8, padx=(0,15), pady=5)
+        self.warehouse_combobox.pack(side="left", padx=(0,10))
         if self.warehouses:
             self.warehouse_combobox.set(self.warehouses[0])
             self.selected_warehouse = self.warehouses[0]
-
-        # Currency label and combobox
-        ctk.CTkLabel(info_frame, text="Currency:", font=("Arial", 12, "bold")).grid(row=0, column=9, padx=(0,5), pady=5, sticky="w")
+        ctk.CTkLabel(info_frame, text="Currency:", font=("Arial", 12, "bold")).pack(side="left", padx=(0,5))
         self.currency_combobox = ctk.CTkComboBox(info_frame, values=self.currencies, width=120, command=self.on_currency_select)
-        self.currency_combobox.grid(row=0, column=10, padx=(0,15), pady=5)
+        self.currency_combobox.pack(side="left", padx=(0,10))
         if self.currencies:
             self.currency_combobox.set(self.currencies[0])
             self.selected_currency = self.currencies[0]
-
-        # Transaction Type label and combobox
-        ctk.CTkLabel(info_frame, text="Transaction Type:", font=("Arial", 12, "bold")).grid(row=0, column=11, padx=(0,5), pady=5, sticky="w")
-        self.transaction_type_combobox = ctk.CTkComboBox(info_frame, values=self.transaction_types, width=150, command=self.on_transaction_type_select)
-        self.transaction_type_combobox.grid(row=0, column=12, padx=(0,15), pady=5)
-        if self.transaction_types:
-            self.transaction_type_combobox.set(self.transaction_types[0])
-            self.selected_transaction_type = self.transaction_types[0]
-
-        # Preview History button
-        self.preview_history_btn = ctk.CTkButton(info_frame, text="Preview History", command=self.show_purchase_history, width=150, fg_color="#3b82f6", text_color="white", hover_color="#2563eb", font=("Arial", 12, "bold"))
-        self.preview_history_btn.grid(row=0, column=13, padx=(0,15), pady=5)
 
         # Search bar for barcode or text with search button on right
         search_frame = ctk.CTkFrame(self)
@@ -207,9 +178,6 @@ class PurchaseView(ctk.CTkScrollableFrame):
     def on_currency_select(self, value):
         self.selected_currency = value
         self.refresh_table()
-
-    def on_transaction_type_select(self, value):
-        self.selected_transaction_type = value
 
     def add_new_supplier(self):
         # Open supplier management view
@@ -418,6 +386,3 @@ class PurchaseView(ctk.CTkScrollableFrame):
         self.search_var.set("")
         self.refresh_table()
         messagebox.showinfo("New Transaction", "Started a new transaction.")
-
-    def settings(self):
-        messagebox.showinfo("Settings", "Settings feature is not implemented yet.")
