@@ -123,7 +123,7 @@ class PurchaseView(ctk.CTkScrollableFrame):
         current_height = self.table_frame.winfo_height()
         desired_height = self.winfo_height() - 150  # Adjust 150 as needed for spacing
         if desired_height > current_height:
-            self.table_frame.config(height=desired_height)
+            self.table_frame.configure(height=desired_height)
 
         # Increase text size for better readability
         style = ttk.Style()

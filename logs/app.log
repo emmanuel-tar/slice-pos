@@ -506,3 +506,90 @@
 2025-09-17 13:01:53,843 [INFO] admin opened Purchase Screen.
 2025-09-17 13:02:25,880 [INFO] admin returned to Dashboard from Purchase Screen.
 2025-09-17 13:02:25,880 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 14:08:12,116 [INFO] Database tables created/verified successfully
+2025-09-17 14:08:12,125 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 14:08:12,125 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 14:08:12,454 [INFO] SLICE POS application started successfully
+2025-09-17 14:08:22,479 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 14:08:23,736 [INFO] admin opened Purchase Screen.
+2025-09-17 14:26:22,139 [INFO] Database tables created/verified successfully
+2025-09-17 14:26:22,149 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 14:26:22,149 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 14:26:22,425 [INFO] SLICE POS application started successfully
+2025-09-17 14:26:37,319 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 14:26:38,483 [INFO] admin opened Purchase Screen.
+2025-09-17 14:32:07,242 [INFO] Database tables created/verified successfully
+2025-09-17 14:32:07,254 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 14:32:07,255 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 14:32:07,588 [ERROR] Application startup failed: ['placeholder_text'] are not supported arguments. Look at the documentation for supported arguments.
+2025-09-17 14:33:02,073 [INFO] Database tables created/verified successfully
+2025-09-17 14:33:02,082 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 14:33:02,082 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 14:33:02,357 [INFO] SLICE POS application started successfully
+2025-09-17 14:33:54,170 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 14:33:57,755 [INFO] admin opened Sales Screen.
+2025-09-17 14:33:57,760 [INFO] SalesScreen opened.
+2025-09-17 14:34:06,677 [INFO] User clicked Back on SalesScreen.
+2025-09-17 14:34:06,753 [INFO] admin returned to Dashboard from Sales Screen.
+2025-09-17 14:34:06,756 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 14:36:02,878 [INFO] Database tables created/verified successfully
+2025-09-17 14:36:02,888 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 14:36:02,890 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 14:36:03,176 [ERROR] Application startup failed: 'width' and 'height' arguments must be passed to the constructor of the widget, not the place method
+2025-09-17 14:37:11,927 [INFO] Database tables created/verified successfully
+2025-09-17 14:37:11,936 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 14:37:11,936 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 14:37:12,290 [ERROR] Application startup failed: cannot identify image file 'resources/logo.png'
+2025-09-17 14:37:51,208 [INFO] Database tables created/verified successfully
+2025-09-17 14:37:51,220 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 14:37:51,220 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 14:37:51,708 [INFO] SLICE POS application started successfully
+2025-09-17 14:38:08,021 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 14:39:57,026 [INFO] Database tables created/verified successfully
+2025-09-17 14:39:57,033 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 14:39:57,033 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 14:39:57,346 [INFO] SLICE POS application started successfully
+2025-09-17 14:41:50,917 [INFO] Database tables created/verified successfully
+2025-09-17 14:41:50,926 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 14:41:50,926 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 14:41:51,239 [INFO] SLICE POS application started successfully
+2025-09-17 14:43:02,269 [INFO] Database tables created/verified successfully
+2025-09-17 14:43:02,277 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 14:43:02,277 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 14:43:02,514 [ERROR] Application startup failed: ['placeholder_text'] are not supported arguments. Look at the documentation for supported arguments.
+2025-09-17 14:44:04,245 [INFO] Database tables created/verified successfully
+2025-09-17 14:44:04,253 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 14:44:04,253 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 14:44:04,623 [INFO] SLICE POS application started successfully
+2025-09-17 14:44:14,507 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 14:51:30,922 [INFO] Database tables created/verified successfully
+2025-09-17 14:51:30,930 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 14:51:30,930 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 14:51:31,177 [INFO] SLICE POS application started successfully
+2025-09-17 14:51:36,826 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 14:51:38,559 [INFO] admin opened Employee Management.
+2025-09-17 14:53:33,176 [INFO] admin returned to Dashboard from Employee Management.
+2025-09-17 14:53:33,182 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 14:53:39,163 [INFO] admin opened Employee Management.
+2025-09-17 14:54:32,877 [INFO] admin returned to Dashboard from Employee Management.
+2025-09-17 14:54:32,879 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 15:06:45,771 [INFO] Database tables created/verified successfully
+2025-09-17 15:06:45,779 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 15:06:45,780 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 15:06:46,039 [INFO] SLICE POS application started successfully
+2025-09-17 15:07:04,110 [INFO] Dashboard shown for user: Fred (admin)
+2025-09-17 15:07:05,302 [INFO] Fred opened Purchase Screen.
+2025-09-17 15:07:16,761 [INFO] Fred returned to Dashboard from Purchase Screen.
+2025-09-17 15:07:16,765 [INFO] Dashboard shown for user: Fred (admin)
+2025-09-17 15:07:19,524 [INFO] Fred opened Employee Management.
+2025-09-17 15:08:12,718 [INFO] Fred returned to Dashboard from Employee Management.
+2025-09-17 15:08:12,722 [INFO] Dashboard shown for user: Fred (admin)
+2025-09-17 15:08:16,617 [INFO] Fred opened Employee Management.
+2025-09-17 15:08:29,680 [INFO] Fred returned to Dashboard from Employee Management.
+2025-09-17 15:08:29,682 [INFO] Dashboard shown for user: Fred (admin)
+2025-09-17 15:18:19,988 [INFO] Database tables created/verified successfully
+2025-09-17 15:18:19,996 [WARNING] escpos library not available. USB printing disabled.
+2025-09-17 15:18:19,996 [INFO] Printer status: {'usb_available': False, 'printer_type': 'File', 'status': 'File mode only'}
+2025-09-17 15:18:20,368 [INFO] SLICE POS application started successfully
+2025-09-17 15:18:27,240 [INFO] Dashboard shown for user: admin (admin)
+2025-09-17 15:18:28,831 [INFO] admin opened Employee Management.

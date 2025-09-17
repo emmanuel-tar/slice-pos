@@ -88,9 +88,10 @@ class DashboardView(ctk.CTkFrame):
             return {f[0] for f in self._feature_defs()}  # all
 
         if role == "manager":
-            return {"sales", "purchase", "reports", "inventory", "employees", "customers", "suppliers", "printer_config"}  # maybe not delivery? include if desired
-            # add "delivery" if managers should access it:
-            # return {"sales", "purchase", "reports", "inventory", "employees", "customers", "suppliers", "delivery"}
+            return {"sales", "purchase", "reports", "inventory", "employees", "customers", "suppliers", "printer_config", "delivery"}
+
+        if role == "supervisor":
+            return {"sales", "purchase", "customers", "suppliers", "inventory", "delivery"}
 
         if role == "cashier":
             return {"sales", "customers", "delivery"}  # minimal
@@ -183,7 +184,15 @@ class DashboardView(ctk.CTkFrame):
         PurchaseView(self.master, on_back=back_to_dashboard)
 
     def open_employees(self):
-        messagebox.showinfo("Employees", "Open Employee Management (to build).")
+        self.pack_forget()
+        logging.info(f"{self.user_data['username']} opened Employee Management.")
+        def back_to_dashboard():
+            for widget in self.master.winfo_children():
+                widget.destroy()
+            logging.info(f"{self.user_data['username']} returned to Dashboard from Employee Management.")
+            DashboardView(self.master, self.user_data)
+        from views.employee_view import EmployeeView
+        EmployeeView(self.master, on_back=back_to_dashboard)
 
     def open_reports(self):
         messagebox.showinfo("Reports", "Open Reports Dashboard (to build).")
